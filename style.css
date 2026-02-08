@@ -382,3 +382,74 @@ footer {
 .social a:hover {
     color: orange;
 }
+@media (max-width: 768px) {
+
+    section {
+        padding: 120px 20px 40px 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo-area {
+        margin-left: 0;
+        margin-top: 10px;
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #home {
+        height: auto;
+        padding-top: 160px;
+        text-align: center;
+    }
+
+    #home img {
+        position: static;
+        width: 220px;
+        margin-top: 20px;
+    }
+
+    #home h1 {
+        font-size: 34px;
+    }
+
+    #home h3 {
+        font-size: 18px;
+    }
+
+    .team-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .events-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .event {
+        width: 95%;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-right {
+        width: 95%;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+}
+
